@@ -1,0 +1,151 @@
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f3f3f1;
+}
+
+.titre {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2b2b2b;
+}
+
+.sous-titre {
+    -fx-font-size: 14px;
+    -fx-text-fill: #555;
+}
+
+.section {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3a3a3a;
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 4;
+    -fx-border-color: #dcdcd6;
+    -fx-border-radius: 4;
+}
+
+.text-field,
+.password-field,
+.combo-box,
+.text-area {
+    -fx-background-radius: 3;
+    -fx-border-radius: 3;
+    -fx-border-color: #cfcfc8;
+    -fx-border-width: 1;
+}
+
+.text-area .content {
+    -fx-background-color: white;
+}
+
+.btn {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 3;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+    -fx-background-color: #555;
+}
+
+.btn:hover {
+    -fx-opacity: 0.92;
+}
+
+.btn-secondaire {
+    -fx-background-color: transparent;
+    -fx-text-fill: #444;
+    -fx-border-color: #b9b9b1;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+}
+
+.btn-bar {
+    -fx-background-color: rgba(255, 255, 255, 0.16);
+    -fx-text-fill: white;
+    -fx-background-radius: 3;
+    -fx-padding: 5 12 5 12;
+    -fx-cursor: hand;
+}
+
+.btn-bar:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.28);
+}
+
+.topbar {
+    -fx-background-color: #444;
+}
+
+.titre-bar {
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.user-bar {
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+}
+
+.badge {
+    -fx-background-color: #b5302f;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 11px;
+    -fx-background-radius: 9;
+    -fx-padding: 2 8 2 8;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #e7e7e1;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: white;
+}
+
+.tab .tab-label {
+    -fx-text-fill: #333;
+}
+
+
+.theme-login {
+    -fx-background-color: #ece8f0;
+}
+
+.theme-login .titre {
+    -fx-text-fill: #5d4b6e;
+}
+
+.theme-login .btn {
+    -fx-background-color: #6c5b7b;
+}
+
+.theme-personnel .topbar {
+    -fx-background-color: #2e6b4f;
+}
+
+.theme-personnel .btn {
+    -fx-background-color: #2e6b4f;
+}
+
+.theme-equipe .topbar {
+    -fx-background-color: #9c6b1f;
+}
+
+.theme-equipe .btn {
+    -fx-background-color: #9c6b1f;
+}
+
+.theme-superviseur .topbar {
+    -fx-background-color: #7a2230;
+}
+
+.theme-superviseur .btn {
+    -fx-background-color: #671b27;
+}

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.gia.vue.ControleurPersonnel" styleClass="theme-personnel">
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT" styleClass="topbar">
+            <padding><Insets top="10" right="14" bottom="10" left="14"/></padding>
+            <Label text="Espace Personnel" styleClass="titre-bar"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="userLabel" styleClass="user-bar"/>
+            <Label fx:id="notifBadge" styleClass="badge"/>
+            <Button text="Notifications" onAction="#gererNotifications" styleClass="btn-bar"/>
+            <Button text="Actualiser" onAction="#gererActualiser" styleClass="btn-bar"/>
+            <Button text="Déconnexion" onAction="#gererDeconnexion" styleClass="btn-bar"/>
+        </HBox>
+    </top>
+    <center>
+        <TabPane tabClosingPolicy="UNAVAILABLE">
+            <Tab text="Déclarer un incident">
+                <VBox spacing="10">
+                    <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+                    <Label text="Nouvelle déclaration" styleClass="section"/>
+                    <TextField fx:id="titreField" promptText="Titre de l'incident"/>
+                    <HBox spacing="10">
+                        <ComboBox fx:id="categorieCombo" promptText="Catégorie"/>
+                        <ComboBox fx:id="graviteCombo" promptText="Gravité"/>
+                        <TextField fx:id="localisationField" promptText="Localisation" HBox.hgrow="ALWAYS"/>
+                    </HBox>
+                    <TextArea fx:id="descriptionArea" promptText="Description détaillée" prefRowCount="4" wrapText="true"/>
+                    <HBox><Button text="Déclarer" onAction="#gererDeclarer" styleClass="btn"/></HBox>
+                </VBox>
+            </Tab>
+            <Tab text="Mes incidents">
+                <VBox spacing="8">
+                    <padding><Insets top="12" right="12" bottom="12" left="12"/></padding>
+                    <Label text="Suivi de mes déclarations" styleClass="section"/>
+                    <TableView fx:id="table" VBox.vgrow="ALWAYS">
+                        <columns>
+                            <TableColumn fx:id="colId" text="N°" prefWidth="45"/>
+                            <TableColumn fx:id="colTitre" text="Titre" prefWidth="180"/>
+                            <TableColumn fx:id="colCategorie" text="Catégorie" prefWidth="95"/>
+                            <TableColumn fx:id="colGravite" text="Gravité" prefWidth="80"/>
+                            <TableColumn fx:id="colStatut" text="Statut" prefWidth="130"/>
+                            <TableColumn fx:id="colAvancement" text="Avancement" prefWidth="240"/>
+                            <TableColumn fx:id="colDate" text="Déclaré le" prefWidth="140"/>
+                        </columns>
+                    </TableView>
+                </VBox>
+            </Tab>
+            <Tab text="Assistant">
+                <VBox spacing="10">
+                    <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+                    <Label text="Assistant GIA" styleClass="section"/>
+                    <HBox spacing="10">
+                        <TextField fx:id="questionField" promptText="Votre question" HBox.hgrow="ALWAYS"/>
+                        <Button text="Demander" onAction="#gererChatbot" styleClass="btn"/>
+                    </HBox>
+                    <TextArea fx:id="reponseArea" editable="false" wrapText="true" prefRowCount="8" VBox.vgrow="ALWAYS"/>
+                </VBox>
+            </Tab>
+        </TabPane>
+    </center>
+</BorderPane>

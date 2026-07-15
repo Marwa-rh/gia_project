@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.gia.vue.ControleurInscription" styleClass="theme-login">
+    <center>
+        <VBox alignment="CENTER" spacing="12" styleClass="card" maxWidth="420">
+            <padding><Insets top="28" right="32" bottom="28" left="32"/></padding>
+            <Label text="Créer un compte" styleClass="titre"/>
+            <TextField fx:id="nomField" promptText="Nom"/>
+            <TextField fx:id="prenomField" promptText="Prénom"/>
+            <TextField fx:id="emailField" promptText="Adresse email"/>
+            <PasswordField fx:id="passwordField" promptText="Mot de passe"/>
+            <PasswordField fx:id="confirmField" promptText="Confirmer le mot de passe"/>
+            <ComboBox fx:id="roleCombo" promptText="Rôle" maxWidth="Infinity"/>
+            <ComboBox fx:id="specialiteCombo" promptText="Spécialité (Équipe uniquement)" maxWidth="Infinity"/>
+            <Button text="S'inscrire" onAction="#gererInscrire" styleClass="btn" maxWidth="Infinity"/>
+            <Button text="Retour à la connexion" onAction="#gererRetour" styleClass="btn-secondaire" maxWidth="Infinity"/>
+        </VBox>
+    </center>
+</BorderPane>
